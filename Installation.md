@@ -1,9 +1,9 @@
-# Installation of Latest Stable Version #
-note this version might lag behind current development changes
+# Latest Stable Version #
+__use this approach unless you know what you are getting yourself into__
 
 `sudo pip install mppsolar`
 
-# Installation into a virtual environment #
+# Using a virtual environment #
 __recommended if testing new features / release__
 for when you want to keep the install and dependencies separate from the rest of the environment
 * create venv folder `mkdir ~/venv`
@@ -14,7 +14,7 @@ for when you want to keep the install and dependencies separate from the rest of
 
 see worked example [here](Using-a-venv)
 
-# Install development version from github #
+# Getting the latest development version from github #
 `sudo pip install -e "git+https://github.com/jblance/mpp-solar.git#egg=mppsolar"`
 
 # Ubuntu Install example #
