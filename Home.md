@@ -31,6 +31,15 @@ to get the latest stable version: `sudo pip install mppsolar`
 
 [More detailed usage](Detailed-Usage)
 
+## Protocol Selection ##
+All devices need to have their commands and responses 'interpreted' / decoded. This uses a protocol definition. 
+
+Many inverters will 'tell' you the protocol they support, unfortunately there are multiple versions of the same protocol (for example protocol PI30 has many differences in different models)
+
+The default protocol for mpp-solar is the base PI30 protocol
+
+There is a database of device details and recommended protocols [here](device-to-protocol-map)
+
 ## Troubleshooting ##
 [Troubleshooting](Troubleshooting)
 
