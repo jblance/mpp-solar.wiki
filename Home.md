@@ -1,7 +1,4 @@
-# MPP-Solar Device Python Package #
-
-__Note: python earlier than version 3.6 is not supported__
-__Note 2: BREAKING CHANGE - command separator changed to `#`__
+# mpp-solar Device Python Package #
 
 Python package with reference library of commands (and responses)
 designed to get information from inverters and other solar inverters and power devices
@@ -29,7 +26,7 @@ The python code is designed to run on Linux type python environments using pytho
 * [more installation options](https://github.com/jblance/mpp-solar/blob/master/docs/installation.md)
 
 ## Usage ###
-`$ mpp-solar -h` or `$ jkbms -h` will display the available options
+`$ mpp-solar -h` will display the available options
 
 [More detailed usage](https://github.com/jblance/mpp-solar/blob/master/docs/usage.md)
 
