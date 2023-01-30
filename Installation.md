@@ -1,11 +1,10 @@
-# Installation #
-
-## Latest Stable Version ##
+# Installation of Latest Stable Version #
 note this version might lag behind current development changes
 
 `sudo pip install mppsolar`
 
-## venv Install - recommended if testing new features / release ##
+# Installation into a virtual environment #
+__recommended if testing new features / release__
 for when you want to keep the install and dependencies separate from the rest of the environment
 * create venv folder `mkdir ~/venv`
 * create venv `python3 -m venv ~/venv/mppsolar`
@@ -15,10 +14,10 @@ for when you want to keep the install and dependencies separate from the rest of
 
 see worked example [here](Using-a-venv)
 
-### Install development version from github ###
+# Install development version from github #
 `sudo pip install -e "git+https://github.com/jblance/mpp-solar.git#egg=mppsolar"`
 
-### Ubuntu Install example ###
+# Ubuntu Install example #
 __created / tested by Dalibor Majksner__
 
 1. Install OS
@@ -39,7 +38,7 @@ settings.
 ![USB power saving issues](https://user-images.githubusercontent.com/1266998/215593075-7ffa5802-f4f5-4734-bae4-f180365f0978.jpg)
 14. Install mpp-solar from jblance github page. Follow instructions
 
-### Run mpp-solar using Docker
+# Run mpp-solar using Docker #
 __created / tested by [Rob Wolff](https://github.com/robwolff3)__
 
 1. Download the [Dockerfile here](https://github.com/jblance/mpp-solar/blob/master/docs/service/Dockerfile) or copy and paste below to the Docker server you want to run the mpp-solar container on:
