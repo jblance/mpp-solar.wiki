@@ -1,0 +1,8 @@
+Use `mpp-solar -p /dev/ttyUSB0 --getDeviceId` (replace /dev/ttyUSB0 with correct port for your device) (supported version 0.16.0 or later) to get your device identifier (for non bluetooth devices)
+
+
+| Device ID | Recommended Protocol | Comments |
+|--|--|--|
+| `PI30-023:PIP-5048MK`  | | | 
+| `PI30-024:PIP-3024MK` | | |
+| `PI30-037:VMIII-5000` | | |
