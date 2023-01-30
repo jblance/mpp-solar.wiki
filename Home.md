@@ -19,7 +19,7 @@ Currently has support for:
 ## Compute hardware support ##
 The python code is designed to run on Linux type python environments using python 3.6 or newer
 
-[Hardware that has been known to work](https://github.com/jblance/mpp-solar/blob/master/docs/hardware.md)
+[Hardware that has been known to work](supported_hardware)
 
 ## Installation ##
 to get the latest stable version: `sudo pip install mppsolar`
