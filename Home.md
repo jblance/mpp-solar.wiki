@@ -29,10 +29,8 @@ to get the latest stable version: `sudo pip install mppsolar`
 ## Usage ###
 `$ mpp-solar -h` will display the available options
 
-[More detailed usage](https://github.com/jblance/mpp-solar/blob/master/docs/usage.md)
+[More detailed usage](Detailed-Usage)
 
 ## Troubleshooting ##
-[Troubleshooting](https://github.com/jblance/mpp-solar/blob/master/docs/troubleshooting.md)
+[Troubleshooting](Troubleshooting)
 
-## Full Documentation ##
-[More detailed documentation](https://github.com/jblance/mpp-solar/blob/master/docs/README.md)
