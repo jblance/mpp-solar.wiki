@@ -1,5 +1,4 @@
-# Usage
-
+# Example Commands
 * Run 'QPI' command against an inverter (will use default protocol PI30) connected via direct USB on /dev/hidraw0 (will output results to screen)
   * `$ mpp-solar -p /dev/hidraw0 -c QPI`
 * Run the above with more information about what is happening (INFO level messages)
@@ -40,7 +39,7 @@ battery_voltage_offset_for_fans_on	0              	10mV
 pv1_charging_power
 ```
 
-## Troubleshooting / Notes ##
+# Troubleshooting / Notes #
 - The commands default to using `/dev/ttyUSB0` if you are using direct USB connection try adding `-p /dev/hidraw0` to the commands
 - if you have other USB devices connected the inverter might show up as `/dev/hidraw1` or `/dev/hidraw2`
 - if uncertain, remove and re-connect the connection to the inverter and look at the end of the `dmesg` response to see what was reconnected
@@ -48,7 +47,7 @@ pv1_charging_power
 - if you are getting no/unexpected results add `-I` to the command to get some extra information
 - if you are getting no/unexpected results add `-D` to the command to get lots of extra information
 
-## mpp-solar arguments
+# mpp-solar arguments
 `$ mpp-solar -h`
 ```
 usage: mpp-solar [-h] [-n NAME] [-p PORT] [--porttype PORTTYPE] [-P {PI00,PI16,PI18,PI30,PI41,VED}] [-T TAG] [-b BAUD] [-o [OUTPUT]] [--keepcase] [--filter FILTER]
@@ -92,7 +91,7 @@ optional arguments:
 
 ```
 
-## List available commands for a protocol
+# List available commands for a protocol
 To list all the available commands for a given protocol, specify the protocol and `-c` but do not supply a command
 
 `$ mpp-solar -P PI30 -c`
@@ -147,7 +146,7 @@ getInfo                       	BLE Device Information inquiry
 getCellData                   	BLE Cell Data inquiry
 ```
 
-## List available output processors
+# List available output processors
 To list all the available output processors, specify `-o` but do not supply any outputs
 `$ mpp-solar -o`
 ```
@@ -166,7 +165,7 @@ screen                        	[the default output module] outputs the results t
 tag_mqtt                      	outputs the to the supplied mqtt broker using the supplied tag as the topic: eg {tag}/max_charger_range 120.0	    
 ```
 
-## Example
+# Example
 run mpp-solar
 - giving the 'run' the name FirstInverter
 - executing the command QPIRI
