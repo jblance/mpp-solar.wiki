@@ -39,9 +39,7 @@ settings.
 ![USB power saving issues](https://user-images.githubusercontent.com/1266998/215593075-7ffa5802-f4f5-4734-bae4-f180365f0978.jpg)
 14. Install mpp-solar from jblance github page. Follow instructions
 
-### Docker Example
-# Run mpp-solar using Docker
-
+### Run mpp-solar using Docker
 __created / tested by [Rob Wolff](https://github.com/robwolff3)__
 
 1. Download the [Dockerfile here](https://github.com/jblance/mpp-solar/blob/master/docs/service/Dockerfile) or copy and paste below to the Docker server you want to run the mpp-solar container on:
