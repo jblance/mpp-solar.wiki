@@ -19,7 +19,7 @@ Currently has support for:
 ## Compute hardware support ##
 The python code is designed to run on Linux type python environments using python 3.6 or newer
 
-[Hardware that has been known to work](supported_hardware)
+[Hardware that has been known to work](../Supported-Hardware)
 
 ## Installation ##
 to get the latest stable version: `sudo pip install mppsolar`
