@@ -38,7 +38,7 @@ Many inverters will 'tell' you the protocol they support, unfortunately there ar
 
 The default protocol for mpp-solar is the base PI30 protocol
 
-There is a database of device details and recommended protocols [here](device-to-protocol-map)
+There is a database of device details and recommended protocols [here](Protocol-Recommendations)
 
 ## Troubleshooting ##
 [Troubleshooting](Troubleshooting)
