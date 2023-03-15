@@ -7,6 +7,7 @@ Use `mpp-solar -p /dev/ttyUSB0 --getDeviceId` (replace /dev/ttyUSB0 with correct
 | `PI30-024:PIP-3024MK` | | |
 | `PI30-037:VMIII-5000` | | |
 | `PI30-044:MKS2-8000` | `PI30MAX` | |
+| `PI30:045:MKS2-6500` | `PI30MAX` | |
 
 
 
