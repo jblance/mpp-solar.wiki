@@ -3,10 +3,10 @@ Use `mpp-solar -p /dev/ttyUSB0 --getDeviceId` (replace /dev/ttyUSB0 with correct
 ## Protocol Map
 | Device ID | Recommended Protocol | Comments |
 |--|--|--|
-| `PI30-023:PIP-5048MK`  | | | 
-| `PI30-024:PIP-3024MK` | | |
-| `PI30-037:VMIII-5000` | | |
-| `PI30-044:MKS2-8000` | `PI30MAX` | |
+| `PI30:023:PIP-5048MK`  | | | 
+| `PI30:024:PIP-3024MK` | | |
+| `PI30:037:VMIII-5000` | | |
+| `PI30:044:MKS2-8000` | `PI30MAX` | |
 | `PI30:045:MKS2-6500` | `PI30MAX` | |
 
 
@@ -35,3 +35,4 @@ Use `mpp-solar -p /dev/ttyUSB0 --getDeviceId` (replace /dev/ttyUSB0 with correct
 | 026 | Axpert MLV 5K-48 |
 | 037 | VMIII-5000 |
 | 044 | MKS2-8000 |
+| 045 | MKS2-6500 |
