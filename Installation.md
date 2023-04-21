@@ -23,7 +23,7 @@ __on a fresh raspbian lite install__
 * allow current user to run containers `sudo usermod -aG docker [user_name]`
 * ensure you have setup ssh key for git https://docs.github.com/en/authentication/connecting-to-github-with-ssh
 * clone repo `git clone git@github.com:jblance/mpp-solar.git`
-*...
+* ...
 
 
 # Ubuntu Install example #
