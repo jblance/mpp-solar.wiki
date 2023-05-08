@@ -10,7 +10,13 @@ Use `mpp-solar -p /dev/ttyUSB0 --getDeviceId` (replace /dev/ttyUSB0 with correct
 | `PI30:044:MKS2-8000` | `PI30MAX` | |
 | `PI30:045:MKS2-6500` | `PI30MAX` | |
 
-
+## JKBMS Protocol Map
+use `jkbms -p <mac address> -c getInfo` (replace `<mac address>` with correct mac for your device)
+| HW Version | SW Version | Recommended Protocol | Comments |
+|--|--|--|--|
+|  |  | `jk02` | |
+| 3.0 | 3.3.0 | `jk04` | |
+| 11.XW | 11.26 | `jkv11` | |
 
 ## PI30 Model Details Table
 | QGMN | QMN |
