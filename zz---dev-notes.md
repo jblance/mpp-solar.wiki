@@ -1,4 +1,4 @@
-# powermon configuration
+# powermon
 ## config file 1st level items
 ```yaml
 device       # specifies device details incl port and protocol
