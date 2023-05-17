@@ -14,13 +14,13 @@ daemon       # configuration of the daemon
 ## device
 example config for a serially attached (likely USB to TTL or RS232 adapter) inverter from MPP-Solar
 ```yaml
-device:
-  name: Inverter_6         # optional but recommended, will default to "unnamed_device"
+device:                    # required
+  name: Inverter_6         # required, defaults to "unnamed_device" if not supplied
   id: 123456789            # optional, normally serial number
   model: 1012LV-MK         # optional
   manufacturer: MPP-Solar  # optional
-  port:
-    path: /dev/ttyUSB0
-    type: serial
-    protocol: PI30
+  port:                    # required
+    type: serial           # required
+    path: /dev/ttyUSB0     # optional, may be required depending on port type
+    protocol: PI30         # required, defaults to PI30 if not supplied
 ```
