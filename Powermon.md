@@ -1,5 +1,4 @@
 # powermon configuration
-## config file 1st level items
 - powermon expects the configuration to be in yaml and stored in a file that is specified to the command with the `-C` argument
 - powermon is built to run one instance per device (inverter / bms / shunt etc) 
   - thus has exactly one port and one protocol defined
