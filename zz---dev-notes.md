@@ -10,7 +10,6 @@ commands      # an array of commands and command configurations including output
 mqttbroker    # details of the mqttbroker
 api           # details of the api
 daemon        # configuration of the daemon
-loop_duration # how many seconds between loop runs, or 'once' to only run once
 ```
 ## device
 example config for a serially attached (likely USB to TTL or RS232 adapter) inverter from MPP-Solar
