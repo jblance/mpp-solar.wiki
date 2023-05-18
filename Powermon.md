@@ -1,8 +1,8 @@
-# powermon
+# powermon configuration
 ## config file 1st level items
 - powermon expects the configuration to be in yaml and stored in a file that is specified to the command with the `-C` argument
 - powermon is built to run one instance per device (inverter / bms / shunt etc) 
-    - thus has exactly one port and one protocol defined
+  - thus has exactly one port and one protocol defined
 
 ```yaml
 device        # specifies device details incl port and protocol
@@ -24,3 +24,17 @@ device:                    # required, but will create a test device with protoc
     path: /dev/ttyUSB0     # optional, may be required depending on port type
     protocol: PI30         # required, defaults to PI30 if not supplied
 ```
+
+# powermon with docker
+with a docker file
+```Dockerfile
+FROM python:3.9-buster
+
+RUN pip install mppsolar
+ENTRYPOINT ["powermon"]
+CMD ["--help"]
+```
+- first build an image and tag it
+  - `docker build -t powermon-dk .`
+- then commands can be run against it
+  - `docker run -rm powermon-dk -v`
