@@ -37,4 +37,4 @@ CMD ["--help"]
 - first build an image and tag it
   - `docker build -t powermon-dk .`
 - then commands can be run against it
-  - `docker run -rm powermon-dk -v`
+  - `docker run --rm powermon-dk -v`
