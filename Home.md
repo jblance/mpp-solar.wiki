@@ -24,7 +24,7 @@ The python code is designed to run on Linux type python environments using pytho
 ## Installation ##
 to get the latest stable version: `sudo pip install mppsolar`
 
-[more installation options](https://github.com/jblance/mpp-solar/blob/master/docs/installation.md)
+[more installation options](installation.md)
 
 ## Usage ###
 `$ mpp-solar -h` will display the available options
