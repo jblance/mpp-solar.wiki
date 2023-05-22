@@ -20,7 +20,7 @@ device:                    # required, but will create a test device with protoc
   manufacturer: MPP-Solar  # optional
   port:                    # required
     type: serial           # required, options test, serial, usb
-    path: /dev/ttyUSB0     # optional, may be required depending on port type
+    path: /dev/ttyUSB0     # options depend on port type - see next section
     protocol: PI30         # required, defaults to PI30 if not supplied
 ```
 ### port types and options
