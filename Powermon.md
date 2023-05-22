@@ -19,8 +19,21 @@ device:                    # required, but will create a test device with protoc
   model: 1012LV-MK         # optional
   manufacturer: MPP-Solar  # optional
   port:                    # required
-    type: serial           # required
+    type: serial           # required, options test, serial, usb
     path: /dev/ttyUSB0     # optional, may be required depending on port type
     protocol: PI30         # required, defaults to PI30 if not supplied
 ```
-
+### port types and options
+```yaml
+type: serial
+path: /dev/ttyUSB0 # required
+baud: 2400         # required
+```
+```yaml
+type: usb
+path: /dev/hidraw0 # required
+```
+```yaml
+type: test
+response_number: 0 # optional, if not supplied will select one of the available test responses randomly
+```
