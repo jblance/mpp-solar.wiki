@@ -37,3 +37,11 @@ path: /dev/hidraw0 # required, defaults to '/dev/hidraw0' if not supplied
 type: test
 response_number: 0 # optional, if not supplied will select one of the available test responses randomly
 ```
+
+## commands
+```yaml
+device: 
+  ...
+commands:
+- command: QPI # minimum is a single command
+```
