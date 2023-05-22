@@ -24,21 +24,3 @@ device:                    # required, but will create a test device with protoc
     protocol: PI30         # required, defaults to PI30 if not supplied
 ```
 
-# powermon with docker
-in parent dir of mpp-solar src, ie
-```bash
-~ $ ls -l
--rw-r--r--  1 pi pi   84 May 18 15:16 Dockerfile
-drwxr-xr-x 12 pi pi 4096 May 17 10:00 mpp-solar  
-```
-create Dockerfile as below
-```Dockerfile
-FROM python:3.9-buster
-
-COPY ./mpp-solar /mpp-solar/
-RUN pip install -e /mpp-solar/
-```
-- first build an image and tag it
-  - `docker build -t dk .`
-- then commands can be run against it
-  - `docker run --rm dk powermon -C /mpp-solar/powermon/config/min.yaml`
