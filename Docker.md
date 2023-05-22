@@ -1,13 +1,31 @@
-# Installing Docker on pi
-
-# Developing using Docker on raspberry pi #
+# Installing Docker on pi raspberry pi #
 __on a fresh raspbian lite install__
 * install git `sudo apt-get install git`
 * install docker `curl -fsSL https://get.docker.com -o get-docker.sh` and then `sudo sh get-docker.sh`
 * allow current user to run containers `sudo usermod -aG docker [user_name]`
 * ensure you have setup ssh key for git https://docs.github.com/en/authentication/connecting-to-github-with-ssh
 * clone repo `git clone git@github.com:jblance/mpp-solar.git`
-* ...
+
+# Run development code in docker
+* create Dockerfile as below
+```Dockerfile
+FROM python:3.9-buster
+
+COPY ./mpp-solar /mpp-solar/
+RUN pip install -e /mpp-solar/
+```
+should have:
+```bash
+~ $ ls -l
+-rw-r--r--  1 pi pi   84 May 18 15:16 Dockerfile
+drwxr-xr-x 12 pi pi 4096 May 17 10:00 mpp-solar  
+```
+
+- build an image and tag it
+  - `docker build -t mp .`
+- then commands can be run against it
+  - `docker run --rm mp powermon -C /mpp-solar/powermon/config/min.yaml`
+  - `docker run --rm --device=/dev/hidraw0 mp mpp-solar -p /dev/hidraw0 -P pi30max -c QPI`
 
 # Run mpp-solar using Docker #
 __created / tested by [Rob Wolff](https://github.com/robwolff3)__
@@ -64,20 +82,4 @@ services:
      - /dev/ttyUSB0:/dev/ttyUSB0
 ```
 # powermon with docker
-in parent dir of mpp-solar src, ie
-```bash
-~ $ ls -l
--rw-r--r--  1 pi pi   84 May 18 15:16 Dockerfile
-drwxr-xr-x 12 pi pi 4096 May 17 10:00 mpp-solar  
-```
-create Dockerfile as below
-```Dockerfile
-FROM python:3.9-buster
 
-COPY ./mpp-solar /mpp-solar/
-RUN pip install -e /mpp-solar/
-```
-- first build an image and tag it
-  - `docker build -t dk .`
-- then commands can be run against it
-  - `docker run --rm dk powermon -C /mpp-solar/powermon/config/min.yaml`
