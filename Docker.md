@@ -10,7 +10,7 @@ __on a fresh raspbian lite install__
   * clone repo `git clone git@github.com:jblance/mpp-solar.git`
 * create Dockerfile as below
 ```Dockerfile
-FROM python:3.10-buster
+FROM python:3.10-slim
 
 COPY ./mpp-solar /mpp-solar/
 RUN pip install -e /mpp-solar/
