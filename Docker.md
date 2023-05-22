@@ -3,13 +3,14 @@ __on a fresh raspbian lite install__
 * install git `sudo apt-get install git`
 * install docker `curl -fsSL https://get.docker.com -o get-docker.sh` and then `sudo sh get-docker.sh`
 * allow current user to run containers `sudo usermod -aG docker [user_name]`
-* ensure you have setup ssh key for git https://docs.github.com/en/authentication/connecting-to-github-with-ssh
-* clone repo `git clone git@github.com:jblance/mpp-solar.git`
 
 # Run development code in docker
+* clone git repo
+  * ensure you have setup ssh key for git https://docs.github.com/en/authentication/connecting-to-github-with-ssh
+  * clone repo `git clone git@github.com:jblance/mpp-solar.git`
 * create Dockerfile as below
 ```Dockerfile
-FROM python:3.9-buster
+FROM python:3.10-buster
 
 COPY ./mpp-solar /mpp-solar/
 RUN pip install -e /mpp-solar/
