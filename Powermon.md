@@ -39,9 +39,26 @@ response_number: 0 # optional, if not supplied will select one of the available 
 ```
 
 ## commands
+- the commands section can have 1 or multiple commands
+- each command can be a simple text command, or have additional information
 ```yaml
 device: 
   ...
 commands:
 - command: QPI # minimum is a single command
+- command: QDI
+  type: basic # optional, defaults to basic options: basic, ???
+```
+- when a command will run is controlled by the `trigger`, trigger types are `every`, `at`, `loops`
+```yaml
+ ...
+- command: QPI
+  trigger:
+    every: 25 # run every 25 seconds (approx)
+- command: QDI
+  trigger:
+    at: "12:56" # run at 12:56 hours each day
+- command: QMOD
+  trigger:
+    loops: 50 # rn every 50 loops (not recommended)
 ```
