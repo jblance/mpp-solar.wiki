@@ -76,7 +76,7 @@ commands:
   outputs:
   - type: screen  # more complete outputs definition, allowing for additional output configuration
 - command: QPIGS
-  outputs:                  # outputs config with 2 outputs
+  outputs:        # outputs config with 2 outputs
   - type: screen
   - type: mqtt
 ```
