@@ -49,6 +49,7 @@ commands:
 - command: QDI
   type: basic # optional, defaults to basic options: basic, ???
 ```
+### command triggers
 - when a command will run is controlled by the `trigger`, trigger types are `every`, `at`, `loops`
 ```yaml
  ...
@@ -61,4 +62,27 @@ commands:
 - command: QMOD
   trigger:
     loops: 50 # rn every 50 loops (not recommended)
+```
+### command outputs
+- the results of each command can be sent to one or more outputs, options are:
+  - screen - just print the results to stdout
+  - xxxx
+```yaml
+...
+- command: QPI
+  outputs: screen # simplest outputs definition
+- command: QDI
+  outputs:
+  - type: screen    # more complete output definition, including format type
+    format: simple  # simple is the default output format
+- command: QMOD
+  outputs:                  # outputs config with 2 outputs
+  - type: screen
+    format: 
+      type: table           # more complete format definition, overriding common format defaults
+      keep_case: True
+      remove_spaces: False
+      extra_info: True
+      filter: ^ac|^pv       # filter keyword to filter results (based on regex on post processed parameter names)
+  - type: mqtt
 ```
