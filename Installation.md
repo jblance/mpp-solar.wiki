@@ -12,6 +12,10 @@ for when you want to keep the install and dependencies separate from the rest of
 * activate venv `source venv/mppsolar/bin/activate` (needed each time before using)
 * pip install from git `pip install -e "git+https://github.com/jblance/mpp-solar.git#egg=mppsolar"` (only needed if the code is updated)
 
+# Using Docker #
+* pull image `$ docker pull jblance/mppsolar`
+* run commands `$ docker run --rm --device=/dev/hidraw0 jblance/mppsolar mpp-solar -p /dev/hidraw0 -P pi30max -c QPI`
+
 # Developing mppsolar #
 * install poetry `sudo pip install poetry`
 * clone repo `git clone git@github.com:jblance/mpp-solar.git`
