@@ -66,7 +66,23 @@ commands:
 ### command outputs
 - the results of each command can be sent to one or more outputs, options are:
   - screen - just print the results to stdout
-  - xxxx
+  - mqtt - send results to mqtt broker
+```yaml
+...
+- command: QPI    # without an outputs definition, output will default to `screen`
+- command: QMOD
+  outputs: screen # simplest outputs definition
+- command: QDI
+  outputs:
+  - type: screen  # more complete outputs definition, allowing for additional output configuration
+- command: QPIGS
+  outputs:                  # outputs config with 2 outputs
+  - type: screen
+  - type: mqtt
+```
+### command output formats
+- prior to being 'outputted' the results are processed through a formatter, formatters also have configuration options
+
 ```yaml
 ...
 - command: QPI
