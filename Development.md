@@ -8,5 +8,5 @@
 
 
 # Getting the latest development version from github #
-`sudo pip install -e "git+https://github.com/jblance/mpp-solar.git#egg=mppsolar"`
+`pip install -e "git+https://github.com/jblance/mpp-solar.git#egg=mppsolar"`
 
