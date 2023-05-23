@@ -85,20 +85,18 @@ commands:
 
 ```yaml
 ...
-- command: QPI
-  outputs: screen # simplest outputs definition
 - command: QDI
   outputs:
   - type: screen    # more complete output definition, including format type
     format: simple  # simple is the default output format
 - command: QMOD
-  outputs:                  # outputs config with 2 outputs
+  outputs:
   - type: screen
     format: 
-      type: table           # more complete format definition, overriding common format defaults
-      keep_case: True
-      remove_spaces: False
-      extra_info: True
-      filter: ^ac|^pv       # filter keyword to filter results (based on regex on post processed parameter names)
-  - type: mqtt
+      type: table           # more complete format definition
+      keep_case: False      # convert parameter name to lower case (default False)
+      remove_spaces: True   # remove spaces in parameter name (default True)
+      extra_info: False     # include extra_info from protocol definition (eg icon) in output, (default False)
+      excl_filter: ^error   # exclude parameters that match regex (based on parameter format after processing
+      filter: ^ac|^pv       # filter keyword to filter results, will display parameters that match the regex
 ```
