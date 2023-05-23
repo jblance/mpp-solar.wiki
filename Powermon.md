@@ -25,16 +25,16 @@ device:                    # required, but will create a test device with protoc
 ```
 ### port types and options
 ```yaml
-type: serial
+type: serial       # for use with direct serial or USB to serial adapters
 path: /dev/ttyUSB0 # required, defaults to '/dev/ttyUSB0' if not supplied
 baud: 2400         # required, defaults to 2400 if not supplied 
 ```
 ```yaml
-type: usb
+type: usb          # for use with direct usb connections
 path: /dev/hidraw0 # required, defaults to '/dev/hidraw0' if not supplied
 ```
 ```yaml
-type: test
+type: test         # used for testing protocols, returns 'canned' responses that are defined in the protocol definition
 response_number: 0 # optional, if not supplied will select one of the available test responses randomly
 ```
 
