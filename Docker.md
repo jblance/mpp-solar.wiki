@@ -1,3 +1,35 @@
+# Run mpp-solar in docker (using mpp-solar docker image)
+- assuming docker is install (otherwise see next section)
+- pull image
+`$ docker pull jblance/mppsolar`
+```
+Using default tag: latest
+latest: Pulling from jblance/mppsolar
+f03b40093957: Already exists 
+05c2151a829c: Already exists 
+413e4e4760ae: Already exists 
+92ec8b395aa1: Already exists 
+295d2f1818b0: Already exists 
+7f5a0b1f1088: Already exists 
+Digest: sha256:a2861b484549d3351adc69b84251a75386033dc4fb88f57c94c018d8db569ac1
+Status: Downloaded newer image for jblance/mppsolar:latest
+docker.io/jblance/mppsolar:latest
+```
+`$ docker images`
+```
+REPOSITORY         TAG       IMAGE ID       CREATED          SIZE
+jblance/mppsolar   latest    56784f786abf   58 minutes ago   151MB
+```
+- if wanted, add a simpler tag (for easier running) `$ docker tag jblance/mppsolar mpp`
+```
+REPOSITORY         TAG       IMAGE ID       CREATED             SIZE
+jblance/mppsolar   latest    56784f786abf   About an hour ago   151MB
+mpp                latest    56784f786abf   About an hour ago   151MB
+```
+- run a test command `$ docker run --rm mpp mpp-solar -v`
+```
+Solar Device Command Utility, version: 0.15.59
+```
 # Installing Docker on pi raspberry pi #
 __on a fresh raspbian lite install__
 * install git `sudo apt-get install git`
