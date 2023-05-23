@@ -69,14 +69,21 @@ commands:
   - mqtt - send results to mqtt broker
 ```yaml
 ...
-- command: QPI    # without an outputs definition, output will default to `screen`
+# without an outputs definition, output will default to `screen`
+- command: QPI    
+
+# simplest outputs definition
 - command: QMOD
-  outputs: screen # simplest outputs definition
+  outputs: screen 
+
+# more complete outputs definition, allowing for additional output configuration
 - command: QDI
   outputs:
-  - type: screen  # more complete outputs definition, allowing for additional output configuration
+  - type: screen  
+
+# outputs config with 2 outputs
 - command: QPIGS
-  outputs:        # outputs config with 2 outputs
+  outputs:        
   - type: screen
   - type: mqtt
 ```
@@ -86,14 +93,17 @@ commands:
 ```yaml
 ...
 - command: QDI
+
+# more complete output definition, including format type
   outputs:
-  - type: screen    # more complete output definition, including format type
+  - type: screen    
     format: simple  # simple is the default output format
 - command: QMOD
   outputs:
   - type: screen
+    # more complete format definition
     format: 
-      type: table           # more complete format definition
+      type: table           # display results in a table
       keep_case: False      # convert parameter name to lower case (default False)
       remove_spaces: True   # remove spaces in parameter name (default True)
       extra_info: False     # include extra_info from protocol definition (eg icon) in output, (default False)
