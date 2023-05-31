@@ -89,6 +89,13 @@ commands:
 ```
 ### command output formats
 - prior to being 'outputted' the results are processed through a formatter, formatters also have configuration options
+- available formats:
+  - hass       : home assistant suitable mqtt style messages
+  - htmltable  : htmltable of parameter / value / units 
+  - raw        : the raw response        
+  - simple     : parameter=value units 
+  - table      : table of parameter / value / units formatted with spaces (default) or lines (draw_line = True)
+  - topics     :
 
 ```yaml
 ...
