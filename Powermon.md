@@ -111,10 +111,10 @@ commands:
     # more complete format definition
     format: 
       type: table           # display results in a table
-      draw_lines: False     # use ascii box characters to outline the results table
+      draw_lines: False     # use ascii box characters to outline the results table (default False)
       keep_case: False      # convert parameter name to lower case (default False)
       remove_spaces: True   # remove spaces in parameter name (default True)
       extra_info: False     # include extra_info from protocol definition (eg icon) in output, (default False)
       excl_filter: ^error   # exclude parameters that match regex (based on parameter format after processing
-      filter: ^ac|^pv       # filter keyword to filter results, will display parameters that match the regex
+      filter: ^ac|^pv       # filter keyword to filter results, will display parameters that match the regex (processed after excl_filter)
 ```
