@@ -55,10 +55,24 @@ drwxr-xr-x 12 pi pi 4096 May 17 10:00 mpp-solar
 ```
 
 - build an image and tag it
-  - `docker build -t mp .`
+  - `$ docker build -t mp .`
 - then commands can be run against it
-  - `docker run --rm mp powermon -C /mpp-solar/powermon/config/min.yaml`
-  - `docker run --rm --device=/dev/hidraw0 mp mpp-solar -p /dev/hidraw0 -P pi30max -c QPI`
+  - `$ docker run --rm mp powermon -C /mpp-solar/powermon/config/min.yaml`
+  - `$ docker run --rm --device=/dev/hidraw0 mp mpp-solar -p /dev/hidraw0 -P pi30max -c QPI`
+
+# build new docker image
+- prepare Dockerfile
+```
+FROM python:3.10-slim
+
+RUN pip install mppsolar==0.15.62
+```
+- build image `$ docker build -t jblance/mppsolar:0.15.62 .`
+- tag as latest `$ docker tag jblance/mppsolar:0.15.62 jblance/mppsolar:latest`
+- login `$ docker login -u username`
+- push to dockerhub `$ docker push jblance/mppsolar:0.15.62`
+- push latest tag `$ docker push jblance/mppsolar`
+
 
 # Run mpp-solar using Docker #
 __created / tested by [Rob Wolff](https://github.com/robwolff3)__
