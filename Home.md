@@ -22,7 +22,10 @@ The python code is designed to run on Linux type python environments using pytho
 [Hardware that has been known to work](Supported-Hardware)
 
 ## Installation ##
-to get the latest stable version: `sudo pip install mppsolar`
+to get the latest stable version: 
+- `pip install mppsolar` (minimal install), or
+- `pip install mppsolar[ble]` (install including BLE support aka jkbms), or
+- `docker pull jblance/mppsolar:latest` (docker install)
 
 [more installation options](Installation)
 
