@@ -4,6 +4,7 @@ Use `mpp-solar -p /dev/ttyUSB0 --getDeviceId` (replace /dev/ttyUSB0 with correct
 | Device ID | Recommended Protocol | Comments |
 |--|--|--|
 | `PI16:000:00000.27` | `PI16` | |
+| `17:058` | `PI17M58` | Model 58 variant of PI17|
 | `PI30:023:PIP-5048MK`  | | | 
 | `PI30:024:PIP-3024MK` | | |
 | `PI30:037:VMIII-5000` | | |
