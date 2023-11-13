@@ -1,5 +1,10 @@
+# Setting up development environment #
+_example from fresh raspbian install_
+* install pip `sudo apt-get install python3-pip`
+* install poetry `sudo apt-get install python3-poetry`
+* install git `sudo apt-get install git`
+
 # Developing mppsolar #
-* install poetry `pip install poetry`
 * clone repo `git clone git@github.com:jblance/mpp-solar.git`
 * cd into folder `cd mpp-solar`
 * activate poetry virtual environmnet `poetry shell`
