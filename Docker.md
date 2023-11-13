@@ -1,3 +1,9 @@
+# Installing Docker on pi raspberry pi #
+__on a fresh raspbian lite install__
+* install git `sudo apt-get install git`
+* install docker `curl -fsSL https://get.docker.com -o get-docker.sh` and then `sudo sh get-docker.sh`
+* allow current user to run containers `sudo usermod -aG docker [user_name]`
+
 # Run mpp-solar in docker (using mpp-solar docker image)
 - assuming docker is install (otherwise see next section)
 - pull image
@@ -30,11 +36,6 @@ mpp                latest    56784f786abf   About an hour ago   151MB
 ```
 Solar Device Command Utility, version: 0.15.59
 ```
-# Installing Docker on pi raspberry pi #
-__on a fresh raspbian lite install__
-* install git `sudo apt-get install git`
-* install docker `curl -fsSL https://get.docker.com -o get-docker.sh` and then `sudo sh get-docker.sh`
-* allow current user to run containers `sudo usermod -aG docker [user_name]`
 
 # Run development code in docker
 * clone git repo
