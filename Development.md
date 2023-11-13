@@ -20,7 +20,3 @@ _example from fresh raspbian install_
 Solar Device Command Utility, version: 0.16.14-dev, python version: 3.11.2
 ```
 
-
-# Getting the latest development version from github #
-`pip install -e "git+https://github.com/jblance/mpp-solar.git#egg=mppsolar"`
-
