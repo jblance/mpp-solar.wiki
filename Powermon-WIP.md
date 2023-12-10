@@ -25,7 +25,8 @@
 ```
 
 ## `output.process` ##
-
+```
 - the device sends data (a result with a ResultType eg: ResultType.INDEXED)
       - with one or more values (responses, each with a ResponseType eg: ResponseType.INT)
       - these are converted to useful data (readings, each with a ReadingType eg ReadingType.WATTS )
+```
