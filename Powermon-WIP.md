@@ -11,9 +11,10 @@
 
 ## `port.run_command` ##
 * run command and return result
-* `result = self.send_and_receive(command)`
-* `result = command.build_result(raw_response=response_line, protocol=self.get_protocol())`
+* `[port] result = self.send_and_receive(command)`
+* `[port] result = command.build_result(raw_response=response_line, protocol=self.get_protocol())`
 ```python
+     # command
         trimmed_response = protocol.check_response_and_trim(raw_response)
         result = Result(
             self.code, result_type=self.command_definition.result_type,
