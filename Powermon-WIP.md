@@ -10,7 +10,17 @@
     * for each output: `output.process(result=result, mqtt_broker=self.mqtt_broker)`
 
 ## `port.run_command` ##
-
+* run command and return result
+* `result = self.send_and_receive(command)`
+* `result = command.build_result(raw_response=response_line, protocol=self.get_protocol())`
+```python
+        trimmed_response = protocol.check_response_and_trim(raw_response)
+        result = Result(
+            self.code, result_type=self.command_definition.result_type,
+            reading_definitions=self.get_reading_definitions(),
+            parameters=self.command_definition.parameters, raw_response=trimmed_response
+        )
+```
 ## `output.process` ##
 
 
