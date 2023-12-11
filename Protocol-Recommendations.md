@@ -10,6 +10,7 @@ Use `mpp-solar -p /dev/ttyUSB0 --getDeviceId` (replace /dev/ttyUSB0 with correct
 | `PI30:037:VMIII-5000` | | |
 | `PI30:044:MKS2-8000` | `PI30MAX` | |
 | `PI30:045:MKS2-6500` | `PI30M045` | Model 45 variant of PI30 |
+| `PI30:054:MKS2-5600` | `PI30M045` | Model 54 variant of PI30 |
 
 ## JKBMS Protocol Map
 use `jkbms -p <mac address> -c getInfo` (replace `<mac address>` with correct mac for your device)
@@ -44,3 +45,4 @@ use `jkbms -p <mac address> -c getInfo` (replace `<mac address>` with correct ma
 | 037 | VMIII-5000 |
 | 044 | MKS2-8000 |
 | 045 | MKS2-6500 |
+| 054 | MKS2-5600 |
