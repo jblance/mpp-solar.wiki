@@ -1,4 +1,31 @@
 # Application Flow #
+- Build a `Device`, add `Command` objects (inc override)
+- Device has `Port` which has `Protocol`
+
+`Protocol` object has:
+- protocol id
+- dict of command definitions, ie definitions of all the supported commands for this protocol
+and functions to:
+- add / remove / count / get command definitions
+- check validity / crc / trim / split response
+
+`Port` has `run_command` which uses `send_and_receive` which returns a `Result`
+
+`Command` object has:
+- command code
+- command type
+- command definition `CommandDefinition` ie definition for this command only
+- trigger
+- outputs
+- overrides
+
+`CommandDefinition` (part of Command) has:
+- 
+
+Result has:
+
+
+# code flow #
 * device is built from config (including port `port_from_config(config.get("port"))`)
 * commands added to device `device.add_command(Command.from_config(command_config))`
   * add_command gets the command definition from the protocol `self.port.protocol.get_command_with_command_string(command.code)`
