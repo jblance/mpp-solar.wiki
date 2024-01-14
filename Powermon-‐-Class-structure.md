@@ -58,3 +58,17 @@ classDiagram
 
 - `Device.run()` is called in a loop, checking if `Command.is_due()`, if it is the command is run with `Device.port.run_command(Command)`
 - this returns a `Result`, which is build in `Port` with `Command.build_result(raw_response, Protocol)`
+- Command.build_result()` then:
+    - checks response is valid: `protocol.check_valid(raw_response)`
+    - checks crc is correct: `protocol.check_crc(raw_response)`
+    - trims the response: `protocol.trim_response(raw_response)`
+    - splits response into individual values: `protocol.split_response(trimmed_response, self.command_definition)`
+    - builds the result:
+    - ```python
+        result = Result(
+            result_type=self.command_definition.result_type,
+            command_definition=self.command_definition,
+            raw_response=raw_response,
+            responses=responses
+        )
+
