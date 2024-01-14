@@ -82,7 +82,7 @@ classDiagram
 
 - `Device.run()` is called in a loop, checking if `Command.is_due()`, if it is the command is run with `Device.port.run_command(Command)`
 - this returns a `Result`, which is build in `Port` with `Command.build_result(raw_response, Protocol)`
-- Command.build_result()` then:
+- `Command.build_result()` then:
     - checks response is valid: `protocol.check_valid(raw_response)`
     - checks crc is correct: `protocol.check_crc(raw_response)`
     - trims the response: `protocol.trim_response(raw_response)`
@@ -95,4 +95,12 @@ classDiagram
             raw_response=raw_response,
             responses=responses
         )
+- `Result` sets readings with
+  - ```python
+      @readings.setter
+        def readings(self, responses):
+          self._readings = self.decode_responses(responses=responses)
+- `Result.decode_responses()` uses the `ResultType` to decode the responses into a list of `Readings`
+- `Device.run()` then loops through the outputs and runs process on each:
+  - `output.process(Command, Result, mqtt_broker, device_info)`
 
