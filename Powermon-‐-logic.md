@@ -85,18 +85,17 @@ classDiagram
   }
 ```
 # Config / Command Parsing #
-- At startup, powermon processes the config file (yaml) and builds the objects as above - `Device` is the entry point / main controller
-- `__init__` optionally builds mqtt broker object
-  - `mqtt_broker = MqttBroker.from_config(config=config.get("mqttbroker"))`
-- `__init__` builds device object
-  - `device = Device.from_config(config=config.get("device"))`
+- At startup, powermon processes the config file (yaml) and builds the objects as above 
+- `__init__` optionally builds mqtt broker object: `mqtt_broker = MqttBroker.from_config(config=config.get("mqttbroker"))`
+- `__init__` builds device object: `device = Device.from_config(config=config.get("device"))`
 - `__init__` loops through all the commands in the config and adds them to the device
   - `device.add_command(Command.from_config(command_config))`
     - the command definition is found with `command.command_definition = self.port.protocol.get_command_definition(command.code)` and added to the list with `Device.commands.append(command)`
-    - outputs are added with `outputs.multiple_from_config(config)` which uses `getOutputClass(output_type, formatter=_format)` to instantiate the correct output class and set the formatter
+    - outputs are added with `outputs.multiple_from_config(config)` which uses `getOutputClass(OutputType, formatter)` to instantiate the correct output class and set the formatter
 
 
 # Command Execution / Run Loop #
+- `Device` is the entry point / main controller
 - `Device.run()` is called in a loop, checking if `Command.is_due()`, if it is the command is run with `Device.port.run_command(Command)`
 - this returns a `Result`, which is build in `Port` with `Command.build_result(raw_response, Protocol)`
 - `Command.build_result()` then:
