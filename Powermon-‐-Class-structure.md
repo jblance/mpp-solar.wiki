@@ -44,6 +44,7 @@ classDiagram
   Command "1" --o "*" Output
   Command "1" --o "1" Trigger
   Command "1" --o "1" CommandDefinition
+  Command "1" --o "1" Result
   class CommandDefinition{
     code
     description
@@ -53,6 +54,29 @@ classDiagram
     test_responses: list
     regex: str
     get_reading_definition(lookup: str|int) -> ReadingDefinition
+  }
+  CommandDefinition"1" --o "*" ReadingDefinition
+  class ReadingDefinition{
+    index
+    response_type: ResponseType
+    description: str
+    device_class: str
+    state_class: str
+    icon: str
+    unit: str
+    options: list | dict
+    default: int | str
+    format_template: str
+    reading_from_raw_response(raw_value) -> list[Reading]
+    translate_raw_response(raw_value) "calls reading_from_raw_response"
+  }
+  class Result{
+    result_type: ResultType
+    command_definition: CommandDefinition
+    raw_response: bytes
+    readings: list[Reading]
+    decode_responses(self, responses) -> list[Reading]
+    readings_from_response(response, reading_definition: ReadingDefinition) -> list[Reading]
   }
 ```
 
