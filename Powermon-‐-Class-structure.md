@@ -55,3 +55,6 @@ classDiagram
     get_reading_definition(lookup: str|int) -> ReadingDefinition
   }
 ```
+
+- `Device.run()` is called in a loop, checking if `Command.is_due()`, if it is the command is run with `Device.port.run_command(Command)`
+- this returns a `Result`, which is build in `Port` with `Command.build_result(raw_response=response_line, protocol=self.protocol)`
