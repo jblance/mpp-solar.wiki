@@ -80,6 +80,7 @@ classDiagram
   }
 ```
 
+- At startup, powermon processes the config file (yaml) and builds the objects as above - `Device` is the entry point / main controller
 - `Device.run()` is called in a loop, checking if `Command.is_due()`, if it is the command is run with `Device.port.run_command(Command)`
 - this returns a `Result`, which is build in `Port` with `Command.build_result(raw_response, Protocol)`
 - `Command.build_result()` then:
