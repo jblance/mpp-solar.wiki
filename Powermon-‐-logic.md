@@ -78,6 +78,10 @@ classDiagram
     decode_responses(self, responses) -> list[Reading]
     readings_from_response(response, reading_definition: ReadingDefinition) -> list[Reading]
   }
+  class Output{
+    name: str
+    process(Command, Result, mqtt_broker, device_info)
+  }
 ```
 
 - At startup, powermon processes the config file (yaml) and builds the objects as above - `Device` is the entry point / main controller
