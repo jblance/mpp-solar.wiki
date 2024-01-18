@@ -105,12 +105,7 @@ classDiagram
     - splits response into individual values: `protocol.split_response(trimmed_response, self.command_definition)`
     - builds the result:
     - ```python
-        result = Result(
-            result_type=self.command_definition.result_type,
-            command_definition=self.command_definition,
-            raw_response=raw_response,
-            responses=responses
-        )
+        result = Result(command=self, raw_response=raw_response, responses=responses)
 - `Result` sets readings with
   - ```python
       @readings.setter
