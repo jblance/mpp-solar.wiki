@@ -86,9 +86,11 @@ classDiagram
 ```
 # Config / Command Parsing #
 - At startup, powermon processes the config file (yaml) and builds the objects as above 
-- `__init__` optionally builds mqtt broker object: `mqtt_broker = MqttBroker.from_config(config=config.get("mqttbroker"))`
-- `__init__` builds device object: `device = Device.from_config(config=config.get("device"))`
-- `__init__` loops through all the commands in the config and adds them to the device
+- `MqttBroker` - `__init__` optionally builds mqtt broker object: `mqtt_broker = MqttBroker.from_config(config=config.get("mqttbroker"))`
+- `Device` - `__init__` builds device object: `device = Device.from_config(config=config.get("device"))`
+  - `Port` - port is built during Device.from_config() with `port_from_config(config.get("port"))`
+  - `Protocol` - protocol is build in port.from_config() with `get_protocol_definition(protocol=config.get("protocol", "PI30"))`
+- `Command` - `__init__` loops through all the commands in the config and adds them to the device
   - `device.add_command(Command.from_config(command_config))`
     - the command definition is found with `command.command_definition = self.port.protocol.get_command_definition(command.code)` and added to the list with `Device.commands.append(command)`
     - outputs are added with `outputs.multiple_from_config(config)` which uses `getOutputClass(OutputType, formatter)` to instantiate the correct output class and set the formatter
