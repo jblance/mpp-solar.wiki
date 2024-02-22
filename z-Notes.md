@@ -31,3 +31,22 @@ if __name__ == "__main__":
   print('address:', address)
   asyncio.run(main(address))
 ```
+
+# folding comments in markdown
+
+```
+<details>
+<summary>Debug info if needed</summary>
+dg
+sdf
+sf
+
+</details>
+```
+<details>
+<summary>Debug info if needed</summary>
+dg
+sdf
+sf
+
+</details>
