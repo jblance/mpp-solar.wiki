@@ -11,6 +11,7 @@ Use `mpp-solar -p /dev/ttyUSB0 --getDeviceId` (replace /dev/ttyUSB0 with correct
 | `PI30:044:MKS2-8000` | `PI30MAX` | |
 | `PI30:045:MKS2-6500` | `PI30M045` | Model 45 variant of PI30 |
 | `PI30:054:MKS2-5600` | `PI30M054` | Model 54 variant of PI30 |
+| EDECOA EM-554A Hybrid Inverter | `PI30` | |
 
 ## JKBMS Protocol Map
 use `jkbms -p <mac address> -c getInfo` (replace `<mac address>` with correct mac for your device)
