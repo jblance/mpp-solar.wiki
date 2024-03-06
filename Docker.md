@@ -130,4 +130,6 @@ services:
      - /dev/ttyUSB0:/dev/ttyUSB0
 ```
 # powermon with docker
+# running a simple mqtt container
+`docker run --rm  --network=host -v ./docker/mosquitto/config:/mosquitto/config eclipse-mosquitto`
 
