@@ -17,7 +17,7 @@ Currently has support for:
 - Daly BMS
 
 ## Compute hardware support ##
-The python code is designed to run on Linux type python environments using python 3.6 or newer
+The python code is designed to run on Linux type python environments using python 3.10 or newer
 
 [Hardware that has been known to work](Supported-Hardware)
 
