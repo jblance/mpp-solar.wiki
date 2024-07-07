@@ -1,7 +1,7 @@
 # Latest Stable Version #
 __use this approach unless you know what you are getting yourself into__
 
-`sudo pip install mppsolar`
+`pip install mppsolar`
 
 # Using a virtual environment #
 __recommended if testing new features / release__
