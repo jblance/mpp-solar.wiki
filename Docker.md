@@ -64,9 +64,9 @@ drwxr-xr-x 12 pi pi 4096 May 17 10:00 mpp-solar
 # build new docker image
 - prepare Dockerfile
 ```
-FROM python:3.10-slim
+FROM python:3.11-slim
 
-RUN pip install mppsolar==0.15.62
+RUN pip install mppsolar
 ```
 - build image `$ docker build -t jblance/mppsolar:0.15.62 .`
 - tag as latest `$ docker tag jblance/mppsolar:0.15.62 jblance/mppsolar:latest`
